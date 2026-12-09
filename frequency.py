@@ -85,7 +85,13 @@ def main():
                 if a.limit < 1:
                     p.error("limit must be positive")
                 rows = db.execute("SELECT search_key,rank,count,tier FROM ranked_candidates WHERE length=? AND (? IS NULL OR tier=?) ORDER BY rank IS NULL,rank,search_key LIMIT ?", (a.length,a.tier,a.tier,a.limit))
-            print(json.dumps([dict(r) for r in rows], ensure_ascii=False, indent=2))
+            result = [dict(r) for r in rows]
+            if a.command == "words":
+                for item in result:
+                    item["spellings"] = [r[0] for r in db.execute(
+                        "SELECT spelling FROM word_forms WHERE search_key=? AND game_alphabet=1 ORDER BY spelling",
+                        (item["search_key"],))]
+            print(json.dumps(result, ensure_ascii=False, indent=2))
         finally:
             db.close()
 
