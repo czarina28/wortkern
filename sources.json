@@ -1,0 +1,22 @@
+[
+  {
+    "id": "enz",
+    "format": "lines",
+    "revision": "1071d87d9535b57b80ec076c699f2578a28ee9dc",
+    "url": "https://raw.githubusercontent.com/enz/german-wordlist/1071d87d9535b57b80ec076c699f2578a28ee9dc/words",
+    "filename": "enz.txt",
+    "sha256": "20095928ca70974fb5d86e44f10181cee16e2831b0d4b1a4ddd12c261aebc5e9",
+    "license": "CC0-1.0",
+    "license_file": "licenses/ENZ.txt"
+  },
+  {
+    "id": "spielwoerter",
+    "format": "jsonl",
+    "revision": "7533712e382ccdb29d62a8c07861bb89c401c756",
+    "url": "https://raw.githubusercontent.com/marekventur/spielwoerter/7533712e382ccdb29d62a8c07861bb89c401c756/wordlist_accepted.jsonl",
+    "filename": "spielwoerter.jsonl",
+    "sha256": "337fcfcd27214ec87d0c3c37a0ad5008660df8f273389c60d874b92ed4c33b83",
+    "license": "CC0-1.0",
+    "license_file": "licenses/Spielwoerter.txt"
+  }
+]
