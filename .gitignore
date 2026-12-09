@@ -1,0 +1,10 @@
+/data/
+/build/
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite*
+*.db-*
+__pycache__/
+.venv/
+*.pyc
